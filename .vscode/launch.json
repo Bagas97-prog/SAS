@@ -1,0 +1,20 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "SAS",
+            "request": "launch",
+            "type": "al",
+            "environmentType": "Sandbox",
+            "environmentName": "Sandbox-09022026-1",
+            "startupObjectId": 22,
+            "startupObjectType": "Page",
+            "tenant": "8aaacff5-df33-47bf-a8fa-3fea26ff19cd",
+            "breakOnError": "All",
+            "launchBrowser": true,
+            "enableLongRunningSqlStatements": true,
+            "enableSqlInformationDebugger": true,
+            // "schemaUpdateMode": "Recreate"
+        }
+    ]
+}

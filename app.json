@@ -1,0 +1,44 @@
+{
+  "id": "a11b87a0-5730-49ce-9253-35e53914c121",
+  "name": "SAS",
+  "publisher": "Bagas Tama",
+  "version": "1.0.1.8",
+  "brief": "",
+  "description": "",
+  "privacyStatement": "",
+  "EULA": "",
+  "help": "",
+  "url": "",
+  "logo": "",
+  "dependencies": [
+    {
+    "id": "73688eb3-01a5-47e6-868c-95400b04a0df",
+    "name": "SAS Project",
+    "publisher": "DGS",
+    "version": "1.0.1.69"
+  },
+  {
+  "id": "7fb9cd1a-af33-4fd0-afe4-f0b8ba508066",
+  "name": "DGS-Indonesian TAX",
+  "publisher": "DGS",
+  "version": "1.0.0.111"
+}],
+  "screenshots": [],
+  "platform": "1.0.0.0",
+  "application": "21.0.0.0",
+  "idRanges": [
+    {
+      "from": 50200,
+      "to": 50249
+    }
+  ],
+  "resourceExposurePolicy": {
+    "allowDebugging": true,
+    "allowDownloadingSource": false,
+    "includeSourceInSymbolFile": false
+  },
+  "runtime": "10.0",
+  "features": [
+    "NoImplicitWith"
+  ]
+}
